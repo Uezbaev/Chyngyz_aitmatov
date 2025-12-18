@@ -1,0 +1,1 @@
+# Chyngyz_aitmatov
